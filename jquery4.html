@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      #paragraf {
+        width: 600px;
+        height: 80px;
+        background-color: pink;
+        line-height: 80px;
+        text-align: center;
+        font-size: 30px;
+      }
+    </style>
+    <script src="jquery-3.7.1.js"></script>
+
+    <script>
+      $(document).ready(function () {
+        // 1. Event Click (klik sekali)
+        $("#paragraf").click(function () {
+          $("#paragraf").css("color", "white");
+        });
+
+        // 2. Event Mouse Over (mouse masuk area elemen)
+        $("#paragraf").mouseover(function () {
+          $("#paragraf").css("background-color", "silver");
+        });
+
+        // 3. Event Mouse Out (mouse keluar area elemen)
+        $("#paragraf").mouseout(function () {
+          $("#paragraf").css("background-color", "blue");
+        });
+
+        // 4. Event Double Click (klik ganda)
+        $("#paragraf").dblclick(function () {
+          $("#paragraf").css("border", "solid 3px black");
+        });
+      });
+    </script>
+  </head>
+  <body>
+    <p id="paragraf">Praktikum Minggu ke-4 JQuery</p>
+  </body>
+</html>
